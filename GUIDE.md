@@ -24,3 +24,18 @@ vulcanised rubber, Teflon, Super Glue, Slinky
 - Commit the MP4 to the shorts-media branch and push. Video link:
   https://raw.githubusercontent.com/tarangvizag08/git-practice1/shorts-media/FILE.mp4
 - After both uploads, add the topic, date and links to posted.txt and push.
+
+## Before each video: review the numbers
+- YouTube (Zapier "Make API GET Request"): https://youtubeanalytics.googleapis.com/v2/reports
+  ids=channel==MINE, dimensions=video, sort=-views, maxResults=25, startDate=2026-12-22, endDate=today,
+  metrics=views,averageViewDuration,averageViewPercentage,subscribersGained,likes,shares
+- Instagram: https://graph.facebook.com/{media-id}/insights?metric=views,reach,likes,comments,shares,saved,ig_reels_avg_watch_time
+- Add a dated line to analytics.md: numbers per video, one thing to keep, one thing to change.
+- Data lags 1-3 days, and a few views prove nothing. Change one thing at a time.
+
+## Making it more watchable (overrides the 40-55 second length above)
+- Aim for 25-35 seconds. Compare lengths once there is data.
+- First 2 seconds: the most surprising true image or line, already moving. No greeting or date first.
+- Write 3 opening lines, pick the strongest, and keep it honest: no claim the video does not prove.
+- Change something on screen at least every 2 seconds. End on a line that loops back to the opening.
+- Choose the next topic by strongest everyday surprise, not list order. Cut a weak script before rendering.
