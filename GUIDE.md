@@ -39,3 +39,9 @@ vulcanised rubber, Teflon, Super Glue, Slinky
 - Write 3 opening lines, pick the strongest, and keep it honest: no claim the video does not prove.
 - Change something on screen at least every 2 seconds. End on a line that loops back to the opening.
 - Choose the next topic by strongest everyday surprise, not list order. Cut a weak script before rendering.
+
+## Daily posting (from 2026-12-22)
+- Posting is daily. Review analytics ONLY on Sundays, with as few Zapier calls as possible (the free plan has a monthly limit).
+  On other days skip the review step and follow the latest notes in analytics.md.
+- Do not make extra Zapier lookup calls. Check recent media only if an upload reports a problem.
+- When the topic list runs out, choose new true accidental inventions not in posted.txt and verify them.
