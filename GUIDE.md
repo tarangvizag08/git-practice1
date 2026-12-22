@@ -45,3 +45,9 @@ vulcanised rubber, Teflon, Super Glue, Slinky
   On other days skip the review step and follow the latest notes in analytics.md.
 - Do not make extra Zapier lookup calls. Check recent media only if an upload reports a problem.
 - When the topic list runs out, choose new true accidental inventions not in posted.txt and verify them.
+
+## Two videos a day (replaces the one-a-day limit above)
+- Through 2027-01-05 (Asia/Kolkata date): at most 2 posts per date. From 2027-01-06: at most 1 per date.
+- Count today's entries in posted.txt before making anything; stop if the limit is reached. Never repeat a topic.
+- Analytics review stays Sundays only, once that day.
+- Instagram often answers "still processing" on the first publish: wait 3 minutes, check recent media, then retry once if it is not there.
