@@ -51,3 +51,9 @@ vulcanised rubber, Teflon, Super Glue, Slinky
 - Count today's entries in posted.txt before making anything; stop if the limit is reached. Never repeat a topic.
 - Analytics review stays Sundays only, once that day.
 - Instagram often answers "still processing" on the first publish: wait 3 minutes, check recent media, then retry once if it is not there.
+
+## Hook rules (from 2026-12-23)
+- Length 20-30 seconds.
+- Frame 1 already shows movement and a large on-screen hook of 3-5 words; do not rely on the small captions.
+- First spoken line is 6 words or fewer and states the surprise. No date or name before second 3.
+- Prefer subjects everyone owns or eats over lab or industry subjects.
