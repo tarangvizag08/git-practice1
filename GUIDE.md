@@ -57,3 +57,10 @@ vulcanised rubber, Teflon, Super Glue, Slinky
 - Frame 1 already shows movement and a large on-screen hook of 3-5 words; do not rely on the small captions.
 - First spoken line is 6 words or fewer and states the surprise. No date or name before second 3.
 - Prefer subjects everyone owns or eats over lab or industry subjects.
+
+## Wider content mix (from 2026-12-23, owner's request)
+- Besides true inventions: original funny stories and absurd "brainrot" style skits, 45-65 seconds (this overrides the 20-30 s rule for stories).
+- Of each day's two videos, one is a story or skit and one is a short invention fact, so they can be compared.
+- Characters must be our own (e.g. Volt the battery, make_volt.py). No film, game or meme characters, no real people, no copied stories, no gore or adult content.
+- Each story needs a new problem and new jokes; do not reskin an earlier script. Give it a twist ending that loops to the opening.
+- queue.txt, when present, holds a finished video to post next instead of making a new one; delete it after posting.
