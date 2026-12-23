@@ -68,3 +68,10 @@ vulcanised rubber, Teflon, Super Glue, Slinky
 ## Language and look (owner's choice, 2026-12-23)
 - English only. No Hinglish (make_bijli.py is an unused test).
 - Story videos use 3D-shaded characters on 2D backgrounds: make_powercut.py with char3d.c. Build first: gcc -O3 -march=native -ffast-math -fopenmp char3d.c -o char3d -lm
+
+## Teaching and trending videos (from 2026-12-24, replaces the content mix above)
+Owner's direction: no more small object skits (sharpener, pencil and the like). Make videos that teach something (history, geography, science, politics) or ride a current trend or upcoming date, 35-60 s, English.
+- Politics is now allowed (this replaces the earlier ban): explain how things work or what happened. Neutral and factual only, no opinions, no taking sides, no predictions, nothing inflammatory or about religion, no invented quotes, no cartoon caricatures of real people.
+- Before making any video, web search and confirm every fact; for history or politics use at least two reliable sources. If unsure, pick another topic.
+- Start with a question or surprising claim in large text on frame 1.
+- Maps: draw them in code. make_newyear.py has a spinning globe (land shapes from Natural Earth ne_50m_land.geojson on raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/, saved as ne_land.geojson). Do not draw disputed borders.
