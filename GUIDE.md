@@ -64,3 +64,7 @@ vulcanised rubber, Teflon, Super Glue, Slinky
 - Characters must be our own (e.g. Volt the battery, make_volt.py). No film, game or meme characters, no real people, no copied stories, no gore or adult content.
 - Each story needs a new problem and new jokes; do not reskin an earlier script. Give it a twist ending that loops to the opening.
 - queue.txt, when present, holds a finished video to post next instead of making a new one; delete it after posting.
+
+## Language and look (owner's choice, 2026-12-23)
+- English only. No Hinglish (make_bijli.py is an unused test).
+- Story videos use 3D-shaded characters on 2D backgrounds: make_powercut.py with char3d.c. Build first: gcc -O3 -march=native -ffast-math -fopenmp char3d.c -o char3d -lm
