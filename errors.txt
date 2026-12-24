@@ -1,0 +1,1 @@
+2026-12-24 | YouTube upload_video | New_Year_First_Short.mp4 | ('The server returned 429 (Too Many Requests)', 60)
