@@ -291,8 +291,8 @@ make.spiral = () => {
   let s = 0, lead = new V();
   return { scene, cam, update(p, t) {
     s = 42 + 72 * p; place(me, spiralPath, s, 0); me.userData.spin(s);
-    const a = spiralPath(62), m = me.position;
-    cam.position.set(m.x * .5 - 8, 42, m.z * .5 - 4); cam.lookAt(lerp(a.x, m.x, .6), 0, lerp(a.z, m.z, .6) + 3);
+    const m = me.position;
+    cam.position.set(m.x - 5, 46, m.z - 25); cam.lookAt(m.x + 1, 0, m.z - 2);
   }, hud(p, t) {
     text('CURVES START GENTLY', W / 2, 250, 90); text('SPIRAL = CLOTHOID', W / 2, 350, 72, '#38e8ff');
     panel(60, 1080, 960, 350);
