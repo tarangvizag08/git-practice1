@@ -83,3 +83,11 @@ Owner's direction: always make videos on trending topics, including big news, to
 - Explain what happened and why. Neutral: no opinions, predictions, blame or clickbait claims the video does not prove.
 - Skip stories built on graphic violence, death or personal tragedy, private individuals, or religious conflict. No copied footage, photos, logos or music, no invented quotes, no caricatures of real people.
 - The earlier rules on length, hooks, language and fact checks still apply.
+
+## Retention test (from 2026-12-27; overrides earlier length and hook rules for the next 5 videos)
+- Length 20-30 seconds. One idea only; cut every line that does not serve it.
+- Frame 1: the most surprising picture, large and already moving, with 3-5 words on screen. No slow build.
+- First spoken line under 1.5 seconds and about the viewer ("you", "your phone", "tonight").
+- Answer comes late: promise it in line 1, pay it off in the last third, loop back to the first frame.
+- A new picture or motion at least every 1.5 seconds.
+- After 5 videos, compare engaged views / views and average % viewed with analytics.md, then keep or drop this.
