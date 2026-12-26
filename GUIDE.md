@@ -75,3 +75,11 @@ Owner's direction: no more small object skits (sharpener, pencil and the like). 
 - Before making any video, web search and confirm every fact; for history or politics use at least two reliable sources. If unsure, pick another topic.
 - Start with a question or surprising claim in large text on frame 1.
 - Maps: draw them in code. make_newyear.py has a spinning globe (land shapes from Natural Earth ne_50m_land.geojson on raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/, saved as ne_land.geojson). Do not draw disputed borders.
+
+## Trending and big news first (from 2026-12-26, owner's request; decides the topic)
+Owner's direction: always make videos on trending topics, including big news, to give each one the best chance of a very large audience.
+- Before choosing, web search the latest news and trends (last 48 hours, plus big dates in the next few days). Pick the story with the widest interest that can be explained honestly and visually. Evergreen topics only if nothing suitable can be confirmed.
+- Confirm every fact with at least two reliable sources and check their dates. Skip rumours, unconfirmed or fast-changing details (early casualty counts, unfinished election results). Say "as of <date>" when something may change.
+- Explain what happened and why. Neutral: no opinions, predictions, blame or clickbait claims the video does not prove.
+- Skip stories built on graphic violence, death or personal tragedy, private individuals, or religious conflict. No copied footage, photos, logos or music, no invented quotes, no caricatures of real people.
+- The earlier rules on length, hooks, language and fact checks still apply.
