@@ -1,3 +1,4 @@
 2026-12-24 | YouTube upload_video | New_Year_First_Short.mp4 | ('The server returned 429 (Too Many Requests)', 60)
 2026-12-25 | YouTube upload_video | Webb_Folded_Short.mp4 | ('The server returned 429 (Too Many Requests)', 60)
 2026-12-26 | YouTube upload_video | December_Ten_Short.mp4 | ('The server returned 429 (Too Many Requests)', 60)
+2026-12-26 | YouTube upload_video (owner asked to retry) | December_Ten_Short.mp4 | ('The server returned 429 (Too Many Requests)', 60)
