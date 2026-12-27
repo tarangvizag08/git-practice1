@@ -12,3 +12,14 @@ Instagram (@aistoriesfmradio): 0 followers. Likes: New Year 27, Highway 25, Batt
 - Keep: big, widely shared subjects (New Year, highways, phone battery).
 - Change: about half of viewers do not stay past the first seconds (engaged views about 50%). Test a stronger first second and 20-30 s length.
 - This is a small, early sample. Compare again after 5 videos in the new format.
+
+## 2026-12-27 (Sunday review)
+YouTube API (22-27 Dec, lags): views / engaged views / average % viewed
+- Volt 1459 / 737 / 77%
+- New Year 1447 / 784 / 87% (40 s average)
+- Glue 1201 / 565 / 74%
+- Sun in January 1136 / 623 / 80%
+- Microwave 220 / 123 / 222% (small sample)
+Instagram likes: New Year 27, Highway 25, Battery 18, Power cut 8, Moon-Jupiter 6, Dec 9 test post 5, December 4, Webb 3, 2027 calendar 2, others 0-1. Posts from the 26th are only hours old.
+- Keep: big shared subjects and questions people can check for themselves (New Year had the best engaged share, 54%, and % viewed, 87%).
+- Change: engaged share is still 47-56%. Retention test (20-30 s, new first second) starts with the 27 Dec video; compare after 5.
