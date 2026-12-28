@@ -4,7 +4,7 @@ head,tail=src.split("scenes,a=voice()")
 exec(head)
 # name, text for the voice, caption
 S=[("hook","This telescope left Earth folded.","This telescope left Earth folded."),
-("date","It is NASA's Webb telescope, and it launched five years ago today.","It is NASA's Webb telescope, and it launched 5 years ago today."),
+("date","It is NASA's Webb telescope, and it launched on Christmas Day, 2021.","It is NASA's Webb telescope, and it launched on Christmas Day 2021."),
 ("big","It was too big to fly open. So engineers tucked it inside the rocket.","It was too big to fly open. So engineers tucked it inside the rocket."),
 ("shield","In space it unfolded. First, a sunshield about the size of a tennis court.","In space it unfolded. First, a sunshield about the size of a tennis court."),
 ("mirror","Then the mirror. Eighteen golden pieces, six and a half metres across.","Then the mirror. 18 golden pieces, 6.5 metres across."),
@@ -137,7 +137,7 @@ def draw(g,name,t,d):
         text(g,"INFRARED",540,300,140,"ff8a70");text(g,"EARLY GALAXIES",540,1420,70,"ffffff")
     else:
         u=1-ease((p-.45)*1.9);scope(g,540,1040,.95,sh=1-.95*u if p>.45 else 1,mi=1-.98*u if p>.45 else 1)
-        text(g,"5 YEARS AGO",540,330,124,"ffffff");text(g,"TODAY",540,480,150,"ffe14d")
+        text(g,"LAUNCHED",540,330,124,"ffffff");text(g,"DEC 25, 2021",540,480,120,"ffe14d")
 scenes,a=voice()
 surf=cairo.ImageSurface(cairo.FORMAT_ARGB32,W,H)
 print("seconds",len(a)/SR)
@@ -147,4 +147,4 @@ if sys.argv[1]=="stills":
     for k,sc in enumerate(scenes):
         frame(sc,0 if k==0 and len(sys.argv)>2 else int(sc[2]*.8),surf);surf.write_to_png("s.png");sheet.paste(Image.open("s.png").resize((360,640)),((k%5)*360,(k//5)*640))
     sheet.save("sheet.jpg");sys.exit()
-exec("rng="+tail.split("rng=",1)[1].replace("Chocolate_Accident_Short.mp4","Webb_Folded_Short.mp4"))
+exec("rng="+tail.split("rng=",1)[1].replace("Chocolate_Accident_Short.mp4","Webb_Folded_2021_Short.mp4"))
