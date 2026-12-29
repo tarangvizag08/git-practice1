@@ -10,3 +10,4 @@
 2026-12-29 | YouTube upload_video (retry of missed upload) | Public_Domain_2027_Short.mp4 | ('The server returned 429 (Too Many Requests)', 60)
 2026-12-29 | YouTube upload_video | Fireworks_Colors_Short.mp4 | ('The server returned 429 (Too Many Requests)', 60)
 2026-12-29 | YouTube upload_video (scheduled retry) | Public_Domain_2027_Short.mp4 | ('This action has been throttled without retry.', None)
+2026-12-29 | YouTube upload_video (scheduled retry, evening run) | Public_Domain_2027_Short.mp4 | ('This action has been throttled without retry.', None)
