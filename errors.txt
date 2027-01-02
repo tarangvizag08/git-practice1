@@ -12,3 +12,4 @@
 2026-12-29 | YouTube upload_video (scheduled retry) | Public_Domain_2027_Short.mp4 | ('This action has been throttled without retry.', None)
 2026-12-29 | YouTube upload_video (scheduled retry, evening run) | Public_Domain_2027_Short.mp4 | ('This action has been throttled without retry.', None)
 2026-12-29 | YouTube upload_video | Ball_Drop_Sailors_Short.mp4 | ('This action has been throttled without retry.', None)
+2027-01-02 | YouTube upload_video | Rocket_No_Top_Short.mp4 | ('The server returned 429 (Too Many Requests)', 60)
